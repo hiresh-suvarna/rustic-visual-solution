@@ -118,51 +118,51 @@ export default function Home() {
         <div className="container mx-auto max-w-7xl">
           <div className="flex items-center justify-center gap-5 mb-8">
 
-      <div className="h-px w-14 bg-gold/40" />
+            <div className="h-px w-14 bg-gold/40" />
 
-      <span className="uppercase tracking-[0.35em] text-sm font-semibold text-gold">
-        Interactive Experiences
-      </span>
+              <span className="uppercase tracking-[0.35em] text-sm font-semibold text-gold">
+                Interactive Experiences
+              </span>
 
-      <div className="h-px w-14 bg-gold/40" />
-
-    </div>
-          <h2
-            ref={headingRef}
-            className={`text-3xl lg:text-5xl font-bold mb-8 lg:mb-12 text-center transition-all duration-1000 ${
-              isHeadingVisible
-                ? "opacity-100 translate-y-0"
-                : "opacity-0 translate-y-8"
-            }`}
-          >
-            Step Inside Before You Visit
-
-          </h2>
-
-          <p className="text-center text-lg text-muted-foreground mb-10 lg:mb-14 max-w-2xl mx-auto text-black">
-            Click and drag to navigate the space. Use thumbnails to switch between rooms.
-          </p>
-
-          <div className="w-full rounded-2xl overflow-hidden shadow-2xl border border-border/50 bg-card">
-            <iframe
-              src="https://howlsuvarna.viewin360.co/share/collection/7MYMn?logo=1&info=0&logosize=73&fs=1&vr=1&zoom=1&sd=1&autorotate=-0.15&autop=15&autopalt=1&thumbs=3&margin=10"
-              width="100%"
-              height="640"
-              frameBorder="0"
-              allow="xr-spatial-tracking; gyroscope; accelerometer"
-              allowFullScreen
-              scrolling="no"
-              title="360° Virtual Tour Collection"
-              className="w-full min-h-[500px] md:min-h-[600px] lg:min-h-[640px]"
-            />
+            <div className="h-px w-14 bg-gold/40" />
           </div>
+              <h2
+                ref={headingRef}
+                className={`text-3xl lg:text-5xl font-bold mb-8 lg:mb-12 text-center transition-all duration-1000 ${
+                  isHeadingVisible
+                    ? "opacity-100 translate-y-0"
+                    : "opacity-0 translate-y-8"
+                }`}
+              >
+                Step Inside Before You Visit
+
+              </h2>
+
+              <p className="text-center text-lg text-muted-foreground mb-10 lg:mb-14 max-w-2xl mx-auto text-black">
+                Click and drag to navigate the space. Use thumbnails to switch between rooms.
+              </p>
+
+              <div className="w-full rounded-2xl overflow-hidden shadow-2xl border border-border/50 bg-card">
+                <iframe
+                  src="https://superspl.at/s?id=83b76038"
+                  width="100%"
+                  height="640"
+                  style={{ border: 0 }}
+                  allow="fullscreen; xr-spatial-tracking; gyroscope; accelerometer"
+                  allowFullScreen
+                  scrolling="no"
+                  title="360° Virtual Tour Collection"
+                  className="w-full min-h-[500px] md:min-h-[600px] lg:min-h-[640px]"
+                />
+              </div>
+              
         </div>
       </section>
 
       {/* WHAT WE DO */}
-<section className="py-24 lg:py-32 px-6 lg:px-12 bg-[#faf8f4]">
+      <section className="py-24 lg:py-32 px-6 lg:px-12 bg-[#faf8f4]">
 
-  <div className="max-w-5xl mx-auto text-center">
+         <div className="max-w-5xl mx-auto text-center">
 
     {/* Eyebrow */}
 
