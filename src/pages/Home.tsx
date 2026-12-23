@@ -143,16 +143,18 @@ export default function Home() {
               </p>
 
               <div className="w-full rounded-2xl overflow-hidden shadow-2xl border border-border/50 bg-card">
-                <iframe
+               <iframe
                   src="https://superspl.at/s?id=83b76038"
+                  title="360° Virtual Tour Collection"
                   width="100%"
                   height="640"
-                  style={{ border: 0 }}
+                  style={{
+                    border: 0,
+                    display: "block",
+                  }}
                   allow="fullscreen; xr-spatial-tracking; gyroscope; accelerometer"
-                  allowFullScreen
-                  scrolling="no"
-                  title="360° Virtual Tour Collection"
-                  className="w-full min-h-[500px] md:min-h-[600px] lg:min-h-[640px]"
+                  allowFullScreen={true}
+                  referrerPolicy="strict-origin-when-cross-origin"
                 />
               </div>
               
